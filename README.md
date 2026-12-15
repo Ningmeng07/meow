@@ -98,6 +98,13 @@ a build step stale.
 - [logos](docs/logos.md): `meow logos`, the logos preprocessor and logify
 - [commands](docs/commands.md): every command and option
 
+## contributors
+
+this fork is built with ai assistance:
+
+- [ChatGPT](https://chatgpt.com)
+- [DeepSeek](https://github.com/deepseek)
+
 ## license
 
 meow is under the GNU GPL version 3 with one additional term: a project that is built with meow names meow, its author and its repository in its readme. one line is enough:
