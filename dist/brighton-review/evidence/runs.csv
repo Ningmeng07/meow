@@ -1,0 +1,5 @@
+run,instructions_per_tick,ssh_banner_s,first_wire_frame_s,lock_frame_s,mips_samples,mean_mips,median_mips,total_changed_frames,backend_exit
+batch16,16,124.61,1.221,234.9069,509,38.821,38.222,49,0
+neon4,4,79.88,1.3117,154.5139,379,52.146,51.156,135,0
+speed4,4,81.23,1.2395,146.1431,382,52.088,51.642,298,0
+shipping,4,76.29,1.1476,154.851,415,52.312,52.14,341,0
