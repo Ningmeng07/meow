@@ -97,7 +97,7 @@ a build step stale.
 - [plist](docs/plist.md): `meow plist`, xml, binary and json
 - [logos](docs/logos.md): `meow logos`, the logos preprocessor and logify
 - [commands](docs/commands.md): every command and option
-- [Windows x64 technical report (Russian)](dist/brighton-review/REPORT-RU.md): Brighton boot, performance measurements and Xcode import fixes in [PR #1](https://github.com/sqmrak/meow/pull/1)
+- [Windows x64 technical report (Russian)](dist/brighton-review/REPORT-RU.md): Brighton boot, package installation, screen recording, performance measurements and Xcode import fixes in [PR #1](https://github.com/sqmrak/meow/pull/1) and [PR #2](https://github.com/sqmrak/meow/pull/2)
 
 ## contributors
 

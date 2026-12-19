@@ -1,0 +1,5 @@
+run,tick,cold_settings_s,general_s,warm_settings_s,notes
+merged12-1,12,1.6315,0.1961,0.6899,production backend series on disposable disk copy
+merged12-2,12,1.4840,0.1948,0.7019,production backend series on disposable disk copy
+merged12-3,12,1.7108,0.1955,0.6868,production backend series on disposable disk copy
+release-final,12,1.5196,0.1949,0.5599,final release binary with default clock and SSH probe
